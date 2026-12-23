@@ -1,0 +1,198 @@
+# Fills the sound library: free sounds only, licence checked per clip, never more than two jobs at a time.
+# The code lives in the main project and is checked out at one fixed commit (BOT_COMMIT).
+name: Sound intake
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "trial: a few clips into separate trial releases, with timings. intake: fill the library. catalogue: only rebuild it."
+        type: choice
+        options: [trial, intake, catalogue]
+        default: trial
+      clips:
+        description: "Trial only: how many clips (10 to 500)"
+        default: "100"
+      units:
+        description: "Intake only: unit names with spaces between them. Empty: every unfinished unit, most useful first."
+        default: ""
+      minutes:
+        description: "How long each of the two jobs may take in new clips (at most 300)"
+        default: "300"
+  schedule:
+    - cron: "37 19 * * *"
+
+# One run at a time. A second one waits instead of adding jobs: the account shares its 20 with the daily video bot.
+concurrency:
+  group: sound-intake
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  BOT_REPO: DioEnterRight/shorts-bot
+  BOT_COMMIT: 2d4070af21058f5891b35be3bbff526128c0e0b0
+  CLAP: https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a
+  SHORTS_CLAP_THREADS: "4"
+  PYTHONUTF8: "1"
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      lanes: ${{ steps.plan.outputs.lanes }}
+      mode: ${{ steps.plan.outputs.mode }}
+      # Trial runs get releases of their own: trial-<run>-fsd50k, trial-<run>-catalogue-v2.<run> and so on.
+      trial: ${{ steps.plan.outputs.mode == 'trial' && format('trial-{0}', github.run_number) || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ env.BOT_REPO }}
+          ref: ${{ env.BOT_COMMIT }}
+          path: bot
+          sparse-checkout: tools/sounds
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - id: plan
+        env:
+          MODE: ${{ inputs.mode || 'intake' }}
+          UNITS: ${{ inputs.units }}
+          CLIPS: ${{ inputs.clips }}
+        run: |
+          read -ra units <<< "$UNITS"
+          [[ "$MODE" == trial ]] && units=(--trial "$CLIPS")
+          cd bot
+          lanes=$(python -m tools.sounds.plan ../progress.json "${units[@]}")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "lanes=$lanes" >> "$GITHUB_OUTPUT"
+          echo "$MODE: $lanes" >> "$GITHUB_STEP_SUMMARY"
+
+  work:
+    needs: plan
+    if: needs.plan.outputs.mode != 'catalogue' && needs.plan.outputs.lanes != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.lanes) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ env.BOT_REPO }}
+          ref: ${{ env.BOT_COMMIT }}
+          path: bot
+          sparse-checkout: |
+            tools/sounds
+            pipeline
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: 'pip install --require-hashes --only-binary :all: -r requirements.txt'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+      - id: model
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: clap
+          key: clap-${{ hashFiles('clap.sha256') }}
+      - name: Get the listening model
+        if: steps.model.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p clap
+          while read -r _ name; do
+            curl -fsSL --retry 5 --retry-all-errors -A sound-library-intake/1.0 -o "clap/$name" "$CLAP/$name"
+          done < clap.sha256
+      - name: Check the listening model
+        run: cd clap && sha256sum -c ../clap.sha256
+      - name: Take in sounds
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UNITS: ${{ matrix.units }}
+          MOST: ${{ matrix.most }}
+          TRIAL: ${{ needs.plan.outputs.trial }}
+          MINUTES: ${{ inputs.minutes || '300' }}
+        run: |
+          [[ "$MINUTES" =~ ^[0-9]+$ ]] && (( MINUTES <= 300 )) || MINUTES=300
+          args=()
+          for unit in $UNITS; do args+=(--unit "$unit"); done
+          cd bot
+          python -m tools.sounds.intake "${args[@]}" --minutes "$MINUTES" --most "$MOST" --work "$RUNNER_TEMP/work" \
+            --model ../clap --release --trial "$TRIAL" --summary ../summary.json
+      - if: always()
+        run: |
+          { echo '```json'; cat summary.json 2>/dev/null; echo '```'; df -h / | tail -1; } >> "$GITHUB_STEP_SUMMARY"
+
+  catalogue:
+    needs: [plan, work]
+    # Also after a job that failed half-way: its finished packs count.
+    if: >-
+      !cancelled() && needs.plan.result == 'success' &&
+      (needs.plan.outputs.mode == 'catalogue' || needs.plan.outputs.lanes != '[]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ env.BOT_REPO }}
+          ref: ${{ env.BOT_COMMIT }}
+          path: bot
+          sparse-checkout: |
+            tools/sounds
+            pipeline
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: 'pip install --require-hashes --only-binary :all: -r requirements.txt'
+      - name: Build and publish the catalogue
+        env:
+          TRIAL: ${{ needs.plan.outputs.trial }}
+        run: |
+          gh release download catalogue-v1 -R "$GITHUB_REPOSITORY" -D "$RUNNER_TEMP/first"
+          cd bot
+          python -m tools.sounds.catalogue --first "$RUNNER_TEMP/first" --out "$RUNNER_TEMP/new" \
+            --version "catalogue-v2.$GITHUB_RUN_NUMBER" --release "$RUNNER_TEMP/receipts" \
+            --trial "$TRIAL" --progress ../progress.json --publish | tee ../report.txt
+      - run: |
+          { echo '```json'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Look up and play back one sound of the trial
+        if: needs.plan.outputs.mode == 'trial'
+        run: |
+          cd bot
+          python -m tools.sounds.trial_check "$RUNNER_TEMP/new" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save the progress
+        if: needs.plan.outputs.mode != 'trial'
+        run: |
+          git diff --quiet progress.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add progress.json
+          git commit -m "Record the packs of run $GITHUB_RUN_NUMBER"
+          git push
