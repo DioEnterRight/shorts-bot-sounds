@@ -19,6 +19,7 @@ on:
       minutes:
         description: "How long each of the two jobs may take in new clips (at most 300)"
         default: "300"
+  # Sleeps until someone has checked a trial run and set the repository variable NIGHTLY_INTAKE to "on".
   schedule:
     - cron: "37 19 * * *"
 
@@ -43,6 +44,7 @@ env:
 
 jobs:
   plan:
+    if: github.event_name != 'schedule' || vars.NIGHTLY_INTAKE == 'on'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     outputs:
