@@ -10,9 +10,11 @@ The catalogue release supplies SQLite FTS5 metadata and the vectors for semantic
 
 The workflow `Sound intake` adds free sounds by itself, by hand or every night. It runs the code of the [main project](https://github.com/DioEnterRight/shorts-bot/tree/main/tools/sounds) at the fixed commit named in the workflow.
 
-- Each release holds packs of one source (`fsd50k`, `archive`, `packs`, `commons`). A pack is three files: the tar, the listening vectors (`.npy`) and a receipt (`.receipt.json`). The receipt comes last and marks the pack as finished.
+- Each release holds packs of one source (`fsd50k`, `archive`, `packs`, `music`, `music-fma`). A pack is three files: the tar, the listening vectors (`.npy`) and a receipt (`.receipt.json`). The receipt comes last and marks the pack as finished.
 - A receipt lists every stored sound with its author, source page, licence, the evidence for the licence, digests, byte range and quality numbers. It also lists every refused clip with the reason.
 - Only CC0, public domain by the author or a US agency, and CC BY are accepted, clip by clip. CC BY sounds carry a ready credit line. Everything else is refused by code.
+- Music and Indian sounds come from the lists in `ingest/lists`. Only rows marked `store` can be packed, only from the exact lists that a person checked (pinned by SHA-256), and only when the source still states the same licence.
+- Every site is asked only as its robots.txt allows, with the pause it asks for. OpenGameArt, the ccMixter API and the Wikimedia Commons API are closed to robots and are not used.
 - `progress.json` is made from the receipts. A stopped run goes on where it was.
 - Catalogues are published as `catalogue-v2.<run>`. The sounds of `catalogue-v1` keep their ids, rows and vectors.
 

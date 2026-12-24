@@ -6,15 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "trial: a few clips into separate trial releases, with timings. intake: fill the library. catalogue: only rebuild it."
+        description: "trial, music-trial: a few clips into separate trial releases, with timings. intake: fill the library. catalogue: only rebuild it."
         type: choice
-        options: [trial, intake, catalogue]
+        options: [trial, music-trial, intake, catalogue]
         default: trial
       clips:
-        description: "Trial only: how many clips (10 to 500)"
+        description: "Trials only: how many clips (10 to 500)"
         default: "100"
       units:
-        description: "Intake only: unit names with spaces between them. Empty: every unfinished unit, most useful first."
+        description: "Intake only: unit names with spaces between them, or a group such as music. Empty: every unfinished unit."
         default: ""
       minutes:
         description: "How long each of the two jobs may take in new clips (at most 300)"
@@ -37,7 +37,7 @@ defaults:
 
 env:
   BOT_REPO: DioEnterRight/shorts-bot
-  BOT_COMMIT: f93ebb8a15b7ec00f8794ac8ea53eecf316fc3bd
+  BOT_COMMIT: 1eea71d81a43932abc23328cbd502adcde393ec5
   CLAP: https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a
   SHORTS_CLAP_THREADS: "4"
   PYTHONUTF8: "1"
@@ -75,7 +75,10 @@ jobs:
           CLIPS: ${{ inputs.clips }}
         run: |
           read -ra units <<< "$UNITS"
-          [[ "$MODE" == trial ]] && units=(--trial "$CLIPS")
+          if [[ "$MODE" == trial || "$MODE" == music-trial ]]; then
+            units=("--$MODE" "$CLIPS")
+            MODE=trial
+          fi
           cd bot
           lanes=$(python -m tools.sounds.plan ../progress.json "${units[@]}")
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
@@ -132,6 +135,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           UNITS: ${{ matrix.units }}
+          SOUND_LISTS: ${{ github.workspace }}/ingest/lists
           MOST: ${{ matrix.most }}
           TRIAL: ${{ needs.plan.outputs.trial }}
           MINUTES: ${{ inputs.minutes || '300' }}
@@ -199,4 +203,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add progress.json
           git commit -m "Record the packs of run $GITHUB_RUN_NUMBER"
+          # Somebody may have pushed to main while the run was going.
+          git pull --rebase
           git push
