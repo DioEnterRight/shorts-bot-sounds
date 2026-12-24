@@ -37,7 +37,7 @@ defaults:
 
 env:
   BOT_REPO: DioEnterRight/shorts-bot
-  BOT_COMMIT: 88de4cd071b382a0c13400af030438554f67f4c5
+  BOT_COMMIT: f93ebb8a15b7ec00f8794ac8ea53eecf316fc3bd
   CLAP: https://huggingface.co/laion/clap-htsat-unfused/resolve/8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a
   SHORTS_CLAP_THREADS: "4"
   PYTHONUTF8: "1"
