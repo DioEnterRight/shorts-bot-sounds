@@ -1,9 +1,646 @@
 {
+  "archive-asia-2-0001.tar": {
+    "sha256": "7080bead540d5cc35428a7dc5b5c5d64ecc1946a82389c9627ca8d02cf2fef66",
+    "size": 177131520,
+    "count": 20,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-asia-2-0002.tar": {
+    "sha256": "6f8add74780a0cba17fc1f04f3e023a454ed7075c0bb104e0c7434fcfa7277ed",
+    "size": 183111680,
+    "count": 12,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-asia-2-0003.tar": {
+    "sha256": "55c278736b9a190e059f15acf0bbf166de57e79683c5e5c840db7ae8a4babfe4",
+    "size": 190730240,
+    "count": 41,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-asia-2-0004.tar": {
+    "sha256": "1346bd73b849df75cbff5d82e94c841ddb6751d92ee6701a7f29ef4f43f3cef8",
+    "size": 171939840,
+    "count": 4,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-asia-2-0005.tar": {
+    "sha256": "d1010a03265d611fa29bea467d024248bfb9a567bf16c957357c169f86ee0066",
+    "size": 77271040,
+    "count": 7,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-india-1-0001.tar": {
+    "sha256": "eb6401c468ec8e2b311ef5293a144c117a0008e948f1baa361c0f7ad7963ee26",
+    "size": 35778560,
+    "count": 11,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-01-0001.tar": {
+    "sha256": "abcd15aeee834084e1ff459eeba363a78b4f75844002e095c6c983ed1efed20f",
+    "size": 194826240,
+    "count": 22,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-01-0002.tar": {
+    "sha256": "65e679b1ee8a998a621570985d5504055cbbee78c52a5d9f4eb443b73b1b5218",
+    "size": 192501760,
+    "count": 42,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-01-0003.tar": {
+    "sha256": "868baec99e3adf42550d42ae279c6a3fbea88d4d79df4effc47cfa49217407e4",
+    "size": 194754560,
+    "count": 70,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-01-0004.tar": {
+    "sha256": "324fa8b0b46f303fdb8b75a12c96895b8b4686b857dce43ecc0a4fe790e16906",
+    "size": 5652480,
+    "count": 1,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-02-0001.tar": {
+    "sha256": "97b3793ba6883fd803b97ad7f07a32bd92ad0160b4ffa4f53eff3f6271252341",
+    "size": 193832960,
+    "count": 55,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-02-0002.tar": {
+    "sha256": "83d225f3ec57ed4b4d995cccb4ea539bffdd7a574a45b7a0081c84cd17773a3e",
+    "size": 194037760,
+    "count": 84,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-02-0003.tar": {
+    "sha256": "b27980bb41b21b6eca6a8f5fcabbe6f23ba1fa450d3fa86931b051398df7351f",
+    "size": 114524160,
+    "count": 28,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-03-0001.tar": {
+    "sha256": "6fef48020ced37dff8f0229d4588e524d8c127d4ac5751f5dd3e1f78911b0276",
+    "size": 194283520,
+    "count": 86,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-03-0002.tar": {
+    "sha256": "9270b02f7895415964b10312641e5b380cb1bef7a0b7e074cc4c9b4bf8ec2af3",
+    "size": 131829760,
+    "count": 45,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-04-0001.tar": {
+    "sha256": "d224ec352748eb850e24129c8544f12d652dc47655190768fdbc95eea7c22fe0",
+    "size": 181196800,
+    "count": 25,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-04-0002.tar": {
+    "sha256": "14f1f595e4967c405e4aa0f0ae72646c82a66b95b246d57fb1b134dc193ffa30",
+    "size": 192921600,
+    "count": 36,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-04-0003.tar": {
+    "sha256": "6cf8a126a3593084dad896a7b5a7aeebb07c86f1c894c049fe8d12b494fe92df",
+    "size": 193157120,
+    "count": 39,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-04-0004.tar": {
+    "sha256": "c0ba741462a9bc3b893785af0fa412730f1d3fa9cfa77d4ce4d69000bd8c6a1d",
+    "size": 33515520,
+    "count": 13,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-05-0001.tar": {
+    "sha256": "3e085fdf495513d4dc104521cb1de6591f8ec5ea780cc2e775cb876a0d747761",
+    "size": 194478080,
+    "count": 40,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-05-0002.tar": {
+    "sha256": "02d1046047fe9e11838ef928ffcba06a89441fa0db113d3459c53d1c31c646fb",
+    "size": 190515200,
+    "count": 37,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-05-0003.tar": {
+    "sha256": "09fe3c0767410d1a7b693a734b24280d2d0e94ec335cc85d1a1e70e7b0789f76",
+    "size": 189450240,
+    "count": 38,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-05-0004.tar": {
+    "sha256": "cf339261c6a8284799d7fea065e66a508f666cf2972c7072a27ce45fe48ad947",
+    "size": 110970880,
+    "count": 36,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-06-0001.tar": {
+    "sha256": "6c19659c90f6e6cd2bdb56d4eb55c43f0b715e6a632311d9ed6a4d9c35d3be4b",
+    "size": 185169920,
+    "count": 24,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-06-0002.tar": {
+    "sha256": "52c3e73bf853374b443572ae3e026fd33f8020e6d5445fded34f180fe5cd638b",
+    "size": 190115840,
+    "count": 32,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-06-0003.tar": {
+    "sha256": "73770deedfbae4cc760d083ab768e177968d2bc53a23209f082972c5f0d9e4a6",
+    "size": 189153280,
+    "count": 32,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-06-0004.tar": {
+    "sha256": "11ea42c918761df855c11def4bb8f3e78f66b4eb8c5bf8f25803f55de27ee069",
+    "size": 68505600,
+    "count": 11,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-07-0001.tar": {
+    "sha256": "48ba1dfbcf899d39649ac7ae3808f8c590920fa7ead9a9e437ce9d6845435df5",
+    "size": 187504640,
+    "count": 26,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-07-0002.tar": {
+    "sha256": "e6cacef656b3eec9a2193a974f696bc3167879709f87830953b3cdd6f56f7f52",
+    "size": 185978880,
+    "count": 25,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-07-0003.tar": {
+    "sha256": "8ac7013d6bb0a4d0d7621be46a504441841c8b168a592030ce8a8a78c29a9a1e",
+    "size": 103096320,
+    "count": 16,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-08-0001.tar": {
+    "sha256": "dd9a95466f9dd1699d1fd67e3d8c2d4b1e0ad81bc73810efdb9893d29e91cfcb",
+    "size": 193863680,
+    "count": 32,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-08-0002.tar": {
+    "sha256": "3b309d1e4dfab64dca1178538e4e93d150962022a658f48e2316cdd4b977fdf3",
+    "size": 194846720,
+    "count": 28,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-08-0003.tar": {
+    "sha256": "332d56e6809c5665b5aea15fed09107a470917a19d805d58fb11716113598b0c",
+    "size": 194222080,
+    "count": 42,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-08-0004.tar": {
+    "sha256": "6c535a47b665f51ef2ba8cb3af43a4a35e0dca509b638338031903b89bafb238",
+    "size": 77148160,
+    "count": 16,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-09-0001.tar": {
+    "sha256": "5fbe5d496c130799b0a754013b6fc35862f232300287529a224aa41645975650",
+    "size": 192040960,
+    "count": 34,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-09-0002.tar": {
+    "sha256": "70c100900d98ce767d7e2dc997244255c7f44a8c2f23272c69773c39965cb4ca",
+    "size": 193064960,
+    "count": 46,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-09-0003.tar": {
+    "sha256": "4b31f296826465e355d39495fed2ecfbf091f0781cf5ed1c10aa57ca711b34b2",
+    "size": 154726400,
+    "count": 32,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-11-0001.tar": {
+    "sha256": "9d2e11e9ce0f03e672f6ad8caa6c4187eba459932f1bcc78da1c3222abec6cb8",
+    "size": 193146880,
+    "count": 57,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-11-0002.tar": {
+    "sha256": "5549779a8cd0f6c706003dde7d53d76e896d38fd6c97730f8aaa6cfc1892031a",
+    "size": 190842880,
+    "count": 38,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-11-0003.tar": {
+    "sha256": "a09e0ca67f7b153312c8bbe2dfb95f626d6d82de8fb7ffd441dcb4aa10f5e98c",
+    "size": 191201280,
+    "count": 35,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-11-0004.tar": {
+    "sha256": "1d26685e214c873b2e9396fcaf27125ccdcbd88f20e0b0c66f6beb93ec083de6",
+    "size": 18749440,
+    "count": 3,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-13-0001.tar": {
+    "sha256": "b36297da9057f7d2d1b8b775d991ce585e71cd32cc5a3825b960d2c945c47dde",
+    "size": 192481280,
+    "count": 44,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-13-0002.tar": {
+    "sha256": "1db85a625936a47c313e2f7b44a22990e934d5b9207064f77bd7549db535d34c",
+    "size": 193054720,
+    "count": 36,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-13-0003.tar": {
+    "sha256": "94de7f8e08e86ee64ae803e7d1c978bb6a2078e01417c70cfc1cdb833e458f4b",
+    "size": 171591680,
+    "count": 27,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-15-0001.tar": {
+    "sha256": "45cf5b46dd7d7cbb919e34d65e461f76cf9da2f3d345db344253e1b6f00cc5e4",
+    "size": 193607680,
+    "count": 27,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-15-0002.tar": {
+    "sha256": "b279abb88c90ce31d14a933d00a16896d1ec1361b1be31bfb2341869f4c73a62",
+    "size": 190269440,
+    "count": 31,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-15-0003.tar": {
+    "sha256": "0a3c39f7eedcbb88b4a5884a1ebd429d4bffce41d190b1bfed6e381d1a896c20",
+    "size": 193146880,
+    "count": 49,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-15-0004.tar": {
+    "sha256": "101bfe47f713fa2bf42fc52b6d571b9a855da617d84ef20b37934c161cea47c4",
+    "size": 57364480,
+    "count": 14,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-17-0001.tar": {
+    "sha256": "4a04290c96ac1b84efafe4960ec06467452845d0ebdf55aa5be6834ca20375be",
+    "size": 194641920,
+    "count": 85,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-17-0002.tar": {
+    "sha256": "5d7c53d1a2b545595da024b81ac3e925a39aac088fa747b53a3f349590ae9cc7",
+    "size": 193966080,
+    "count": 76,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-17-0003.tar": {
+    "sha256": "e195aa9c55c2f85904b6cdc42ccdd7150e527cadfbf3dcb42a767a6b35ee64d5",
+    "size": 40140800,
+    "count": 16,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-19-0001.tar": {
+    "sha256": "8cea2f7b9adcc9242aa1677ed4453042110a6bd745d7aaed2e1d7688a15e25a2",
+    "size": 193976320,
+    "count": 77,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-19-0002.tar": {
+    "sha256": "a787a83b90b9593a03e361b4cf1ebe6cfb62b0719af35a72add7c0781fc9452e",
+    "size": 177827840,
+    "count": 97,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-21-0001.tar": {
+    "sha256": "37d5d006e0d93faf0847a94fce4d2258911f46cac29f12cb48ef4993317e4eb7",
+    "size": 192204800,
+    "count": 74,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-21-0002.tar": {
+    "sha256": "a12673d551530169091801d63710d55ee4c838a57faf9b958c8d9a955616cbf1",
+    "size": 155289600,
+    "count": 61,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-23-0001.tar": {
+    "sha256": "85cd2efb8639ee0e952fb68cf1d9a4ee784ad1d6038d5cbb74cf9bc1c0d4e187",
+    "size": 193146880,
+    "count": 65,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-23-0002.tar": {
+    "sha256": "b616c73656c2a118f0b294c2a8501073536a62ff90b4b44b21f1b2d76a009bd3",
+    "size": 193761280,
+    "count": 82,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-23-0003.tar": {
+    "sha256": "164247cc69ad4fc1b24747dc90f60452aee6df27b8834a8e7be7093848c2fcbe",
+    "size": 193986560,
+    "count": 92,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-23-0004.tar": {
+    "sha256": "e3f2405849d1ae271dd71f9e929d95d42eda996edc66d96ce2c730c88b23c0d6",
+    "size": 81602560,
+    "count": 61,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-25-0001.tar": {
+    "sha256": "352e4c2fbbd8f0e23b15b20a46a39f1b0de036ad334bf76a499bfedeca9bf463",
+    "size": 188160000,
+    "count": 54,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-25-0002.tar": {
+    "sha256": "505adfa820b576285d3bda0ce025f89b7cf0926e8a99ecbee44d42d327eefdd6",
+    "size": 191590400,
+    "count": 72,
+    "source": "archive",
+    "release": "archive"
+  },
+  "archive-usc-25-0003.tar": {
+    "sha256": "26884869c982aaf53ec45eddf3a035f6fefa64542c412f1f55abdefc28fa7ec3",
+    "size": 97361920,
+    "count": 44,
+    "source": "archive",
+    "release": "archive"
+  },
   "freesound-0001.tar": {
     "sha256": "771bbfd403a70fcaecde78e37f7faa385d86b0f0191ceb55cd165d2cff7382fd",
     "size": 11489280,
     "count": 75,
     "source": "freesound"
+  },
+  "fsd50k-dev-1-0001.tar": {
+    "sha256": "8dcc5806cc0b8318d674e79eab29eb8bd3e3542c092e3846e62f17677f77661f",
+    "size": 194324480,
+    "count": 744,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-1-0002.tar": {
+    "sha256": "7d7ea948410fa7c053ab8f8ae2b27dc6e5344d9e13e650203ff9de38c0608748",
+    "size": 193761280,
+    "count": 766,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-1-0003.tar": {
+    "sha256": "97395569875fdc59570a0e40505c51c3f5c6e755a8af2f8b9627dfeccafd1f69",
+    "size": 194007040,
+    "count": 777,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-1-0004.tar": {
+    "sha256": "518bc8678f18d6ea0507cdc8fa10ed014f59849c88248e56216376fa62274216",
+    "size": 68444160,
+    "count": 259,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-2-0001.tar": {
+    "sha256": "15c0fcfbb50c8b0bec8e08c70c033a01eabb1530656f18ac1a86ed10be109cb1",
+    "size": 194170880,
+    "count": 710,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-2-0002.tar": {
+    "sha256": "ec930a3db135de2921871246e5d65177900fa8eeedad783079ec40503c2c6a3f",
+    "size": 194385920,
+    "count": 740,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-2-0003.tar": {
+    "sha256": "bb6b59a5789130081e7e1e89930e48ee402073676b78ae009a25387428d6bee1",
+    "size": 193740800,
+    "count": 777,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-2-0004.tar": {
+    "sha256": "d8cfca61c59abb8a3392b71e29608d6fb272fb5b3883da737c6cedb7ed027718",
+    "size": 77936640,
+    "count": 288,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-3-0001.tar": {
+    "sha256": "0e8ecc6408f25c949df44fd503c00414cc9ba00fa9b0ca10e60fa9e0af671998",
+    "size": 194304000,
+    "count": 807,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-3-0002.tar": {
+    "sha256": "b192060a0ef3e186311e5f67dd3fa34fe84e866b349cb8530c72817c868193f6",
+    "size": 194058240,
+    "count": 718,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-3-0003.tar": {
+    "sha256": "a48c18c276f616929d29282a2863e8a65aa9ae76362db270d4bc74cb27d2c434",
+    "size": 194252800,
+    "count": 737,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-3-0004.tar": {
+    "sha256": "04f0acaa195059b46a9b8f0406b3dabb5ac16ba61e463ee6496d1465c0c23fa7",
+    "size": 69376000,
+    "count": 233,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-4-0001.tar": {
+    "sha256": "9383cc82c62167f44e745c88db313750853514f61c4f9393b4eeb818adf68890",
+    "size": 194170880,
+    "count": 696,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-4-0002.tar": {
+    "sha256": "a73d236302f302b40eaf452c4e980426baf8d13f20b877a611a1a1fe2e0dda2d",
+    "size": 194160640,
+    "count": 773,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-4-0003.tar": {
+    "sha256": "771950d283904147d702f20b9ed75f28d4c80106463b42af5d424841da816443",
+    "size": 193413120,
+    "count": 792,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-4-0004.tar": {
+    "sha256": "1fa05df5b73041c23d6f5308dbb8ad95ab692a6041c31ec588fea5715093f9d0",
+    "size": 70891520,
+    "count": 261,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-5-0001.tar": {
+    "sha256": "b0f413eeef2100e220d393ffc1a06667415ef08c59742624922e1e9d9b703def",
+    "size": 194355200,
+    "count": 827,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-5-0002.tar": {
+    "sha256": "ca2a366995b4c6a180806c9b883f78db7568e2e28d1be05431dc53af54583539",
+    "size": 194109440,
+    "count": 726,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-5-0003.tar": {
+    "sha256": "a5bf64be73dd2fb39401a82a9cc4d9e7af36dbd261fcf2e5feb24b2c08aa5f68",
+    "size": 193136640,
+    "count": 723,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-5-0004.tar": {
+    "sha256": "628532f5114a05a55d2743f7c274e1942d6221067d18d3b5a9277efae74a2866",
+    "size": 78960640,
+    "count": 279,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-6-0001.tar": {
+    "sha256": "e7a3c69e9cefdcd5f4e4c13e423c65912a771c5824799ab563eaf76d667aff1a",
+    "size": 194437120,
+    "count": 732,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-6-0002.tar": {
+    "sha256": "97f3a9198d354c91a338ea1630991a8481a6a361a68a7f40f85203c696f83859",
+    "size": 193556480,
+    "count": 731,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-dev-6-0003.tar": {
+    "sha256": "b494b6b49772a067b679773827fe8356347c21a033f5629d5014db4a2719ac6f",
+    "size": 89303040,
+    "count": 392,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-1-0001.tar": {
+    "sha256": "36fbf5b0a1fde1c936f86f6c8894a2062142bd31409a798d051341d8cd1a0deb",
+    "size": 194037760,
+    "count": 509,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-1-0002.tar": {
+    "sha256": "6e405cb6a4c161a3bdcd0013ad77e96b7e0ebd51f8b46930ca063b613ef201ff",
+    "size": 194396160,
+    "count": 537,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-1-0003.tar": {
+    "sha256": "bb263b5606f2295c108cd5f943886bc7c4355fc0a6805d298c465606fab2e2e1",
+    "size": 194529280,
+    "count": 567,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-1-0004.tar": {
+    "sha256": "76746498efdf5e654699c3ad8dedd6b687fa73b05763713cb02b688ed955d39d",
+    "size": 194191360,
+    "count": 553,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-1-0005.tar": {
+    "sha256": "6b457deda95d8f2a293ea23c1b7c293f4ab2b2262718d1d082d2a8dfda1ccbd5",
+    "size": 111063040,
+    "count": 285,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-2-0001.tar": {
+    "sha256": "ab43f6629c10b662866812191f24815798193967e0bf7f3d1060080009d7db04",
+    "size": 327680,
+    "count": 1,
+    "source": "fsd50k",
+    "release": "fsd50k"
   },
   "kenney-0001.tar": {
     "sha256": "d306b721231e403c642e0331a63b2bb7cfe16e4d29e387a2820623e2f87adb1b",
@@ -22,5 +659,189 @@
     "size": 1146880,
     "count": 22,
     "source": "original"
+  },
+  "packs-1-0001.tar": {
+    "sha256": "131e98d9c0cae97e49d1c91290e12e375d75bbc4450326d88f40735b1bf1a120",
+    "size": 194314240,
+    "count": 817,
+    "source": "packs",
+    "release": "packs"
+  },
+  "packs-1-0002.tar": {
+    "sha256": "32159f8d7d7453e53b338a6069e489cf3667893028eed430105f97dcbcce4096",
+    "size": 45096960,
+    "count": 389,
+    "source": "packs",
+    "release": "packs"
+  },
+  "units": {
+    "archive-asia-2": {
+      "finished": true,
+      "stored": 84,
+      "refused": 5,
+      "packs": 5
+    },
+    "archive-india-1": {
+      "finished": true,
+      "stored": 11,
+      "refused": 0,
+      "packs": 1
+    },
+    "archive-usc-01": {
+      "finished": true,
+      "stored": 135,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-02": {
+      "finished": true,
+      "stored": 167,
+      "refused": 0,
+      "packs": 3
+    },
+    "archive-usc-03": {
+      "finished": true,
+      "stored": 131,
+      "refused": 0,
+      "packs": 2
+    },
+    "archive-usc-04": {
+      "finished": true,
+      "stored": 113,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-05": {
+      "finished": true,
+      "stored": 151,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-06": {
+      "finished": true,
+      "stored": 99,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-07": {
+      "finished": true,
+      "stored": 67,
+      "refused": 0,
+      "packs": 3
+    },
+    "archive-usc-08": {
+      "finished": true,
+      "stored": 118,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-09": {
+      "finished": true,
+      "stored": 112,
+      "refused": 0,
+      "packs": 3
+    },
+    "archive-usc-11": {
+      "finished": true,
+      "stored": 133,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-13": {
+      "finished": true,
+      "stored": 107,
+      "refused": 0,
+      "packs": 3
+    },
+    "archive-usc-15": {
+      "finished": true,
+      "stored": 121,
+      "refused": 0,
+      "packs": 4
+    },
+    "archive-usc-17": {
+      "finished": true,
+      "stored": 177,
+      "refused": 0,
+      "packs": 3
+    },
+    "archive-usc-19": {
+      "finished": true,
+      "stored": 174,
+      "refused": 0,
+      "packs": 2
+    },
+    "archive-usc-21": {
+      "finished": true,
+      "stored": 135,
+      "refused": 0,
+      "packs": 2
+    },
+    "archive-usc-23": {
+      "finished": true,
+      "stored": 300,
+      "refused": 2,
+      "packs": 4
+    },
+    "archive-usc-25": {
+      "finished": true,
+      "stored": 170,
+      "refused": 0,
+      "packs": 3
+    },
+    "fsd50k-dev-1": {
+      "finished": true,
+      "stored": 2546,
+      "refused": 59,
+      "packs": 4
+    },
+    "fsd50k-dev-2": {
+      "finished": true,
+      "stored": 2515,
+      "refused": 83,
+      "packs": 4
+    },
+    "fsd50k-dev-3": {
+      "finished": true,
+      "stored": 2495,
+      "refused": 94,
+      "packs": 4
+    },
+    "fsd50k-dev-4": {
+      "finished": true,
+      "stored": 2522,
+      "refused": 89,
+      "packs": 4
+    },
+    "fsd50k-dev-5": {
+      "finished": true,
+      "stored": 2555,
+      "refused": 93,
+      "packs": 4
+    },
+    "fsd50k-dev-6": {
+      "finished": true,
+      "stored": 1855,
+      "refused": 53,
+      "packs": 3
+    },
+    "fsd50k-eval-1": {
+      "finished": true,
+      "stored": 2451,
+      "refused": 64,
+      "packs": 5
+    },
+    "fsd50k-eval-2": {
+      "finished": false,
+      "stored": 1,
+      "refused": 0,
+      "packs": 1
+    },
+    "packs-1": {
+      "finished": true,
+      "stored": 1206,
+      "refused": 37,
+      "packs": 2
+    }
   }
 }
