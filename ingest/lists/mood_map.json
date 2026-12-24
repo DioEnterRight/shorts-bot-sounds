@@ -1,0 +1,1427 @@
+{
+ "date": "2026-12-24",
+ "note": "picked from publisher tags and titles, not by ear",
+ "fewer_than_3": [],
+ "moods": {
+  "calm": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100757",
+     "title": "Windswept",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 79,
+     "length_s": 208
+    },
+    {
+     "id": "incompetech:USUAN1100691",
+     "title": "Ripples",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 57,
+     "length_s": 205
+    },
+    {
+     "id": "incompetech:USUAN1600040",
+     "title": "Soaring",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 380
+    },
+    {
+     "id": "incompetech:USUAN1100161",
+     "title": "Meditation Impromptu 03",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 255
+    },
+    {
+     "id": "incompetech:USUAN1100537",
+     "title": "Comfortable Mystery 2",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 65,
+     "length_s": 54
+    },
+    {
+     "id": "incompetech:USUAN1100033",
+     "title": "Trio for Piano, Cello, and Clarinet",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 56,
+     "length_s": 159
+    },
+    {
+     "id": "incompetech:USUAN1100044",
+     "title": "There is Romance",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 93,
+     "length_s": 198
+    },
+    {
+     "id": "incompetech:USUAN1100075",
+     "title": "Silent Night",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 72,
+     "length_s": 131
+    }
+   ],
+   "hi": [
+    {
+     "id": "archive:jamendo-330252/01-1477370-Nerevarin-Relaxing, atmospheric and calm indian sitar in forest.mp3",
+     "title": "Relaxing, atmospheric and calm indian sitar in forest",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-buddha-meditation-cc-0/Gentle Buddha Meditation CC0.mp3",
+     "title": "Gentle Buddha Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-christ-meditation-cc0/Gentle Christ Meditation CC0.mp3",
+     "title": "Gentle Christ Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-harmonium-meditation-cc0/Gentle Harmonium Meditation CC0.mp3",
+     "title": "Gentle Harmonium Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-387579/01-1486266-Nerevarin-Magic Sitar and Fashion Beat.mp3",
+     "title": "Magic Sitar and Fashion Beat",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 62.4,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-387853/01-1486267-Nerevarin-Sitar and Fashion Beat.mp3",
+     "title": "Sitar and Fashion Beat",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 125.3,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-391423/01-1487285-Nerevarin-Relaxing Indian Sitar and Sea.mp3",
+     "title": "Relaxing Indian Sitar and Sea",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 120.5,
+     "indian": true
+    },
+    {
+     "id": "fma:154693",
+     "title": "And the Pendulum Swings",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 214,
+     "indian": true
+    }
+   ],
+   "hi_indian": 8,
+   "hi_other": 0
+  },
+  "serious": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100704",
+     "title": "For the Fallen",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 52,
+     "length_s": 95
+    },
+    {
+     "id": "incompetech:USUAN1100717",
+     "title": "When The Wind Blows",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 58,
+     "length_s": 266
+    },
+    {
+     "id": "incompetech:USUAN1200037",
+     "title": "Music for Funeral Home - Part 11",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 48,
+     "length_s": 453
+    },
+    {
+     "id": "incompetech:USUAN1100008",
+     "title": "With the Sea",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 118,
+     "length_s": 163
+    },
+    {
+     "id": "incompetech:USUAN1100099",
+     "title": "Reaching Out",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 109,
+     "length_s": 61
+    },
+    {
+     "id": "incompetech:USUAN1100104",
+     "title": "Promising Relationship",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 56,
+     "length_s": 108
+    },
+    {
+     "id": "incompetech:USUAN1100113",
+     "title": "Phantasm",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 80,
+     "length_s": 219
+    },
+    {
+     "id": "incompetech:USUAN1100185",
+     "title": "Just As Soon",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 109,
+     "length_s": 228
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1700006",
+     "title": "Hidden Wonders",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 75,
+     "length_s": 180,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-buddha-meditation-cc-0/Gentle Buddha Meditation CC0.mp3",
+     "title": "Gentle Buddha Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-christ-meditation-cc0/Gentle Christ Meditation CC0.mp3",
+     "title": "Gentle Christ Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-harmonium-meditation-cc0/Gentle Harmonium Meditation CC0.mp3",
+     "title": "Gentle Harmonium Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    }
+   ],
+   "hi_indian": 4,
+   "hi_other": 0
+  },
+  "tense": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100505",
+     "title": "Texture for Violincello and Pianoforte No. 2",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 55,
+     "length_s": 184
+    },
+    {
+     "id": "incompetech:USUAN1100773",
+     "title": "Constancy Part Two",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 65,
+     "length_s": 64
+    },
+    {
+     "id": "incompetech:USUAN1100802",
+     "title": "Steel and Seething",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 53,
+     "length_s": 49
+    },
+    {
+     "id": "incompetech:USUAN1100804",
+     "title": "Medusa",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 111,
+     "length_s": 79
+    },
+    {
+     "id": "incompetech:USUAN1200043",
+     "title": "Stormfront",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 334
+    },
+    {
+     "id": "incompetech:USUAN1200055",
+     "title": "Satiate",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 90,
+     "length_s": 192
+    },
+    {
+     "id": "incompetech:USUAN1200059",
+     "title": "Controlled Chaos",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 80,
+     "length_s": 352
+    },
+    {
+     "id": "incompetech:USUAN1100418",
+     "title": "Long note One",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 440
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1100445",
+     "title": "Psychedelic Crater",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 200,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1400049",
+     "title": "Vadodora",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 97,
+     "length_s": 223,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1100418",
+     "title": "Long note One",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 440
+    }
+   ],
+   "hi_indian": 2,
+   "hi_other": 1
+  },
+  "sly": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1700031",
+     "title": "Sunday Dub",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 102,
+     "length_s": 209
+    },
+    {
+     "id": "incompetech:USUAN1100601",
+     "title": "Kool Kats",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 113,
+     "length_s": 201
+    },
+    {
+     "id": "incompetech:USUAN1500058",
+     "title": "Spy Glass",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 110,
+     "length_s": 227
+    },
+    {
+     "id": "incompetech:USUAN1100644",
+     "title": "Sneaky Adventure",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 107,
+     "length_s": 73
+    },
+    {
+     "id": "incompetech:USUAN1100114",
+     "title": "Perigrine Grandeur",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 122,
+     "length_s": 221
+    },
+    {
+     "id": "incompetech:USUAN1100193",
+     "title": "Intuit",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 91,
+     "length_s": 470
+    },
+    {
+     "id": "incompetech:USUAN1100254",
+     "title": "Double Drift",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 90,
+     "length_s": 248
+    },
+    {
+     "id": "incompetech:USUAN1100314",
+     "title": "Babylon",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 104,
+     "length_s": 255
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1400018",
+     "title": "Jalandhar",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 81,
+     "length_s": 249,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1700006",
+     "title": "Hidden Wonders",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 75,
+     "length_s": 180,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1400050",
+     "title": "Vadodora Chill Mix",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 97,
+     "length_s": 223,
+     "indian": true
+    }
+   ],
+   "hi_indian": 3,
+   "hi_other": 0
+  },
+  "shock": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100724",
+     "title": "Pop Goes the Weasel",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 108,
+     "length_s": 69
+    },
+    {
+     "id": "incompetech:USUAN1100209",
+     "title": "Heart of the Beast",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 297
+    },
+    {
+     "id": "incompetech:USUAN1100574",
+     "title": "Awkward Meeting",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 84
+    },
+    {
+     "id": "incompetech:USUAN1100710",
+     "title": "The House of Leaves",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 206
+    },
+    {
+     "id": "incompetech:USUAN1100714",
+     "title": "Redletter",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 268
+    },
+    {
+     "id": "incompetech:USUAN1200087",
+     "title": "Bent and Broken",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 268
+    },
+    {
+     "id": "incompetech:USUAN1500070",
+     "title": "Welcome to HorrorLand",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 250
+    },
+    {
+     "id": "incompetech:USUAN1700035",
+     "title": "Shadowlands 2 - Bridge",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 208
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1100445",
+     "title": "Psychedelic Crater",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 200,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1400049",
+     "title": "Vadodora",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 97,
+     "length_s": 223,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1700035",
+     "title": "Shadowlands 2 - Bridge",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 208
+    }
+   ],
+   "hi_indian": 2,
+   "hi_other": 1
+  },
+  "sad": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100723",
+     "title": "Rains Will Fall",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 85,
+     "length_s": 222
+    },
+    {
+     "id": "incompetech:USUAN1100777",
+     "title": "Relent",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 56,
+     "length_s": 175
+    },
+    {
+     "id": "incompetech:USUAN1700086",
+     "title": "Man Down",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 53,
+     "length_s": 199
+    },
+    {
+     "id": "incompetech:USUAN1100040",
+     "title": "Touching Moments Four - Melody",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 109
+    },
+    {
+     "id": "incompetech:USUAN1100089",
+     "title": "Sad Trio",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 252
+    },
+    {
+     "id": "incompetech:USUAN1100135",
+     "title": "Night on the Docks - Piano",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 174
+    },
+    {
+     "id": "incompetech:USUAN1100276",
+     "title": "Cryptic Sorrow",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "length_s": 480
+    },
+    {
+     "id": "incompetech:USUAN1300009",
+     "title": "Plaint",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 65,
+     "length_s": 197
+    }
+   ],
+   "hi": [
+    {
+     "id": "archive:gentle-buddha-meditation-cc-0/Gentle Buddha Meditation CC0.mp3",
+     "title": "Gentle Buddha Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-christ-meditation-cc0/Gentle Christ Meditation CC0.mp3",
+     "title": "Gentle Christ Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:gentle-harmonium-meditation-cc0/Gentle Harmonium Meditation CC0.mp3",
+     "title": "Gentle Harmonium Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1700006",
+     "title": "Hidden Wonders",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 75,
+     "length_s": 180,
+     "indian": true
+    }
+   ],
+   "hi_indian": 4,
+   "hi_other": 0
+  },
+  "grand": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100423",
+     "title": "Majestic Hills",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 68,
+     "length_s": 199
+    },
+    {
+     "id": "incompetech:USUAN1100277",
+     "title": "Crisis",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 87
+    },
+    {
+     "id": "incompetech:USUAN1100306",
+     "title": "Big Mojo",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 171,
+     "length_s": 157
+    },
+    {
+     "id": "incompetech:USUAN1100358",
+     "title": "Colossus",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 86,
+     "length_s": 271
+    },
+    {
+     "id": "incompetech:USUAN1100451",
+     "title": "Exotic Battle",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 124,
+     "length_s": 169
+    },
+    {
+     "id": "incompetech:USUAN1100494",
+     "title": "Exciting Trailer",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 180,
+     "length_s": 75
+    },
+    {
+     "id": "incompetech:USUAN1100534",
+     "title": "Dark Star",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 170,
+     "length_s": 55
+    },
+    {
+     "id": "incompetech:USUAN1100539",
+     "title": "At Launch",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 102,
+     "length_s": 185
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1100539",
+     "title": "At Launch",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 102,
+     "length_s": 185
+    },
+    {
+     "id": "incompetech:USUAN1100534",
+     "title": "Dark Star",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 170,
+     "length_s": 55
+    },
+    {
+     "id": "incompetech:USUAN1100494",
+     "title": "Exciting Trailer",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 180,
+     "length_s": 75
+    }
+   ],
+   "hi_indian": 0,
+   "hi_other": 3
+  },
+  "hopeful": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100078",
+     "title": "Shiny Tech",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 138,
+     "length_s": 223
+    },
+    {
+     "id": "incompetech:USUAN1100200",
+     "title": "How it Begins",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 96,
+     "length_s": 190
+    },
+    {
+     "id": "incompetech:USUAN1100482",
+     "title": "Happy Alley",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 112,
+     "length_s": 80
+    },
+    {
+     "id": "incompetech:USUAN1100509",
+     "title": "Nothing Broken",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 158,
+     "length_s": 166
+    },
+    {
+     "id": "incompetech:USUAN1100855",
+     "title": "Chipper Doodle v2",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 92,
+     "length_s": 172
+    },
+    {
+     "id": "incompetech:USUAN1300017",
+     "title": "Jaunty Gumption",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 146,
+     "length_s": 118
+    },
+    {
+     "id": "incompetech:USUAN1300018",
+     "title": "Move Forward",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 111,
+     "length_s": 69
+    },
+    {
+     "id": "incompetech:USUAN1300019",
+     "title": "Ambler",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 83,
+     "length_s": 46
+    }
+   ],
+   "hi": [
+    {
+     "id": "archive:jamendo-387579/01-1486266-Nerevarin-Magic Sitar and Fashion Beat.mp3",
+     "title": "Magic Sitar and Fashion Beat",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 62.4,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-387853/01-1486267-Nerevarin-Sitar and Fashion Beat.mp3",
+     "title": "Sitar and Fashion Beat",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 125.3,
+     "indian": true
+    },
+    {
+     "id": "fma:154694",
+     "title": "Elephant Sphere",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 252,
+     "indian": true
+    },
+    {
+     "id": "fma:154695",
+     "title": "Moon Shadow",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 380,
+     "indian": true
+    },
+    {
+     "id": "fma:154696",
+     "title": "The Jewel and Me",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 286,
+     "indian": true
+    },
+    {
+     "id": "fma:154697",
+     "title": "The Magic Bullet",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 318,
+     "indian": true
+    },
+    {
+     "id": "fma:154698",
+     "title": "Thru the Americas",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 324,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-330252/01-1477370-Nerevarin-Relaxing, atmospheric and calm indian sitar in forest.mp3",
+     "title": "Relaxing, atmospheric and calm indian sitar in forest",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 180.0,
+     "indian": true
+    }
+   ],
+   "hi_indian": 8,
+   "hi_other": 0
+  },
+  "curious": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100259",
+     "title": "Disconcerned",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 72,
+     "length_s": 52
+    },
+    {
+     "id": "incompetech:USUAN1100353",
+     "title": "Shamanistic",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 112,
+     "length_s": 182
+    },
+    {
+     "id": "incompetech:USUAN1100436",
+     "title": "Expeditionary",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 114,
+     "length_s": 190
+    },
+    {
+     "id": "incompetech:USUAN1100516",
+     "title": "Frost Waltz",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 99,
+     "length_s": 135
+    },
+    {
+     "id": "incompetech:USUAN1100525",
+     "title": "Vulcan",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 78,
+     "length_s": 215
+    },
+    {
+     "id": "incompetech:USUAN1100585",
+     "title": "Cambodian Odyssey",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 84,
+     "length_s": 74
+    },
+    {
+     "id": "incompetech:USUAN1100639",
+     "title": "Tenebrous Brothers Carnival - Prelude",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 70,
+     "length_s": 435
+    },
+    {
+     "id": "incompetech:USUAN1100655",
+     "title": "Lightless Dawn",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 90,
+     "length_s": 380
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1400018",
+     "title": "Jalandhar",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 81,
+     "length_s": 249,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1700006",
+     "title": "Hidden Wonders",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 75,
+     "length_s": 180,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-391423/01-1487285-Nerevarin-Relaxing Indian Sitar and Sea.mp3",
+     "title": "Relaxing Indian Sitar and Sea",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 120.5,
+     "indian": true
+    },
+    {
+     "id": "fma:154693",
+     "title": "And the Pendulum Swings",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 214,
+     "indian": true
+    },
+    {
+     "id": "fma:154694",
+     "title": "Elephant Sphere",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 252,
+     "indian": true
+    },
+    {
+     "id": "fma:154695",
+     "title": "Moon Shadow",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 380,
+     "indian": true
+    },
+    {
+     "id": "fma:154696",
+     "title": "The Jewel and Me",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 286,
+     "indian": true
+    },
+    {
+     "id": "fma:154697",
+     "title": "The Magic Bullet",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 318,
+     "indian": true
+    }
+   ],
+   "hi_indian": 8,
+   "hi_other": 0
+  },
+  "intimate": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100485",
+     "title": "Memory Lane",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 89,
+     "length_s": 111
+    },
+    {
+     "id": "incompetech:USUAN1100524",
+     "title": "Blue Feather",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 42,
+     "length_s": 278
+    },
+    {
+     "id": "incompetech:USUAN1100638",
+     "title": "The Parting",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 42,
+     "length_s": 184
+    },
+    {
+     "id": "incompetech:USUAN1100658",
+     "title": "Feather Waltz",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 75,
+     "length_s": 90
+    },
+    {
+     "id": "incompetech:USUAN1100680",
+     "title": "Nu Flute",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 60,
+     "length_s": 83
+    },
+    {
+     "id": "incompetech:USUAN1100820",
+     "title": "Amazing Grace 2011",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 79,
+     "length_s": 189
+    },
+    {
+     "id": "incompetech:USUAN1100822",
+     "title": "With Regards",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 66,
+     "length_s": 178
+    },
+    {
+     "id": "incompetech:USUAN1200017",
+     "title": "Peaceful Desolation",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 54,
+     "length_s": 91
+    }
+   ],
+   "hi": [
+    {
+     "id": "archive:gentle-christ-meditation-cc0/Gentle Christ Meditation CC0.mp3",
+     "title": "Gentle Christ Meditation CC0",
+     "author": "Keith Charles Johnson",
+     "licence": "CC0 1.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "fma:154698",
+     "title": "Thru the Americas",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 324,
+     "indian": true
+    },
+    {
+     "id": "incompetech:USUAN1400050",
+     "title": "Vadodora Chill Mix",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 97,
+     "length_s": 223,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-330252/01-1477370-Nerevarin-Relaxing, atmospheric and calm indian sitar in forest.mp3",
+     "title": "Relaxing, atmospheric and calm indian sitar in forest",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 180.0,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-387579/01-1486266-Nerevarin-Magic Sitar and Fashion Beat.mp3",
+     "title": "Magic Sitar and Fashion Beat",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 62.4,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-387853/01-1486267-Nerevarin-Sitar and Fashion Beat.mp3",
+     "title": "Sitar and Fashion Beat",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 125.3,
+     "indian": true
+    },
+    {
+     "id": "archive:jamendo-391423/01-1487285-Nerevarin-Relaxing Indian Sitar and Sea.mp3",
+     "title": "Relaxing Indian Sitar and Sea",
+     "author": "Nerevarin",
+     "licence": "CC BY 3.0",
+     "length_s": 120.5,
+     "indian": true
+    },
+    {
+     "id": "fma:154693",
+     "title": "And the Pendulum Swings",
+     "author": "Little Glass Men",
+     "licence": "CC BY 4.0",
+     "length_s": 214,
+     "indian": true
+    }
+   ],
+   "hi_indian": 8,
+   "hi_other": 0
+  },
+  "busy": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1600008",
+     "title": "Cyborg Ninja",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 160,
+     "length_s": 180
+    },
+    {
+     "id": "incompetech:USUAN1100242",
+     "title": "El Magicia",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 118,
+     "length_s": 246
+    },
+    {
+     "id": "incompetech:USUAN1100011",
+     "title": "Whimsy Groove",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 105,
+     "length_s": 261
+    },
+    {
+     "id": "incompetech:USUAN1100016",
+     "title": "Waunobe March",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 102,
+     "length_s": 93
+    },
+    {
+     "id": "incompetech:USUAN1100056",
+     "title": "Super Polka",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 132,
+     "length_s": 49
+    },
+    {
+     "id": "incompetech:USUAN1100130",
+     "title": "Notanico Merengue",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 181
+    },
+    {
+     "id": "incompetech:USUAN1100217",
+     "title": "Gold Rush",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 48
+    },
+    {
+     "id": "incompetech:USUAN1100225",
+     "title": "Four Beers' Polka",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 124,
+     "length_s": 147
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1100225",
+     "title": "Four Beers' Polka",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 124,
+     "length_s": 147
+    },
+    {
+     "id": "incompetech:USUAN1100217",
+     "title": "Gold Rush",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 48
+    },
+    {
+     "id": "incompetech:USUAN1100130",
+     "title": "Notanico Merengue",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 181
+    }
+   ],
+   "hi_indian": 0,
+   "hi_other": 3
+  },
+  "playful": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100731",
+     "title": "Merry Go",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 132,
+     "length_s": 120
+    },
+    {
+     "id": "incompetech:USUAN1100478",
+     "title": "Monster Promenade",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 117,
+     "length_s": 150
+    },
+    {
+     "id": "incompetech:USUAN1100826",
+     "title": "Gaslamp Funworks",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 82,
+     "length_s": 149
+    },
+    {
+     "id": "incompetech:USUAN1200003",
+     "title": "Batty McFaddin",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 152,
+     "length_s": 201
+    },
+    {
+     "id": "incompetech:USUAN1500014",
+     "title": "Meatball Parade",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 150,
+     "length_s": 205
+    },
+    {
+     "id": "incompetech:USUAN1500053",
+     "title": "Quirky Dog",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 155,
+     "length_s": 149
+    },
+    {
+     "id": "incompetech:USUAN1100006",
+     "title": "Work is Work",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 94,
+     "length_s": 50
+    },
+    {
+     "id": "incompetech:USUAN1100049",
+     "title": "The Chase",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 148,
+     "length_s": 37
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1100049",
+     "title": "The Chase",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 148,
+     "length_s": 37
+    },
+    {
+     "id": "incompetech:USUAN1100006",
+     "title": "Work is Work",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 94,
+     "length_s": 50
+    },
+    {
+     "id": "incompetech:USUAN1500053",
+     "title": "Quirky Dog",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 155,
+     "length_s": 149
+    }
+   ],
+   "hi_indian": 0,
+   "hi_other": 3
+  },
+  "funny": {
+   "en": [
+    {
+     "id": "incompetech:USUAN1100213",
+     "title": "Hammock Fight",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 96,
+     "length_s": 42
+    },
+    {
+     "id": "incompetech:USUAN1400024",
+     "title": "Run Amok",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 148,
+     "length_s": 107
+    },
+    {
+     "id": "incompetech:USUAN1500051",
+     "title": "Wagon Wheel",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 155,
+     "length_s": 304
+    },
+    {
+     "id": "incompetech:USUAN1100790",
+     "title": "Silly Fun",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 100,
+     "length_s": 75
+    },
+    {
+     "id": "incompetech:USUAN1100003",
+     "title": "Poofy Reel",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 93,
+     "length_s": 48
+    },
+    {
+     "id": "incompetech:USUAN1100144",
+     "title": "Mr. Mealey's Mediocre Machine",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 44
+    },
+    {
+     "id": "incompetech:USUAN1100692",
+     "title": "One-eyed Maestro",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 102,
+     "length_s": 118
+    },
+    {
+     "id": "incompetech:USUAN1200107",
+     "title": "Batty McFaddin - Slower",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 125,
+     "length_s": 244
+    }
+   ],
+   "hi": [
+    {
+     "id": "incompetech:USUAN1200107",
+     "title": "Batty McFaddin - Slower",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 125,
+     "length_s": 244
+    },
+    {
+     "id": "incompetech:USUAN1100692",
+     "title": "One-eyed Maestro",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 102,
+     "length_s": 118
+    },
+    {
+     "id": "incompetech:USUAN1100144",
+     "title": "Mr. Mealey's Mediocre Machine",
+     "author": "Kevin MacLeod",
+     "licence": "CC BY 4.0",
+     "bpm": 120,
+     "length_s": 44
+    }
+   ],
+   "hi_indian": 0,
+   "hi_other": 3
+  }
+ }
+}

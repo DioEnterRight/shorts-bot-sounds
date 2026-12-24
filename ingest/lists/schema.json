@@ -1,0 +1,26 @@
+{
+ "file": "music_*.json and indian_sounds.json are JSON arrays, one row per line",
+ "id": "source:key, unique",
+ "title": "",
+ "author": "",
+ "source_page": "the page that states the licence",
+ "file_url": "direct download",
+ "licence_name": "",
+ "licence_url": "",
+ "evidence": "what the source said, copied by the script",
+ "date_checked": "YYYY-MM-DD",
+ "kind": [
+  "music",
+  "ambience",
+  "sfx",
+  "instrument"
+ ],
+ "tags": "list",
+ "length_s": "number or null",
+ "decision": "store = may be uploaded; link = keep the address only; refused = licence forbids; held = do not take, owner decides",
+ "reason": "why not store",
+ "credit": "exact line to publish with a CC BY file",
+ "vocals": "yes | no | unknown",
+ "content_id_risk": "",
+ "optional": "bpm, description, listens, page_checked"
+}

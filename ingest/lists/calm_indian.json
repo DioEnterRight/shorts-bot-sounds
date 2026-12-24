@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-24",
+ "note": "whole file through pipeline/sound_judge.measure() (noisy = high broadband floor); not listened to",
+ "rows": [
+  {
+   "id": "archive:gentle-buddha-meditation-cc-0/Gentle Buddha Meditation CC0.mp3",
+   "title": "Gentle Buddha Meditation CC0",
+   "licence": "CC0 1.0",
+   "noisy": false,
+   "noise_floor_db": -23.6,
+   "lufs": -18.3,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "archive:gentle-christ-meditation-cc0/Gentle Christ Meditation CC0.mp3",
+   "title": "Gentle Christ Meditation CC0",
+   "licence": "CC0 1.0",
+   "noisy": false,
+   "noise_floor_db": -23.3,
+   "lufs": -18.2,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "archive:gentle-harmonium-meditation-cc0/Gentle Harmonium Meditation CC0.mp3",
+   "title": "Gentle Harmonium Meditation CC0",
+   "licence": "CC0 1.0",
+   "noisy": false,
+   "noise_floor_db": -22.7,
+   "lufs": -18.4,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "archive:jamendo-330252/01-1477370-Nerevarin-Relaxing, atmospheric and calm indian sitar in forest.mp3",
+   "title": "Relaxing, atmospheric and calm indian sitar in forest",
+   "licence": "CC BY 3.0",
+   "noisy": false,
+   "noise_floor_db": -43.2,
+   "lufs": -16.8,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "archive:jamendo-387579/01-1486266-Nerevarin-Magic Sitar and Fashion Beat.mp3",
+   "title": "Magic Sitar and Fashion Beat",
+   "licence": "CC BY 3.0",
+   "noisy": false,
+   "noise_floor_db": -24.5,
+   "lufs": -14.8,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "archive:jamendo-387853/01-1486267-Nerevarin-Sitar and Fashion Beat.mp3",
+   "title": "Sitar and Fashion Beat",
+   "licence": "CC BY 3.0",
+   "noisy": false,
+   "noise_floor_db": -22.4,
+   "lufs": -14.4,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "archive:jamendo-391423/01-1487285-Nerevarin-Relaxing Indian Sitar and Sea.mp3",
+   "title": "Relaxing Indian Sitar and Sea",
+   "licence": "CC BY 3.0",
+   "noisy": false,
+   "noise_floor_db": -34.7,
+   "lufs": -16.2,
+   "clipped": 0,
+   "rate": 44100
+  },
+  {
+   "id": "fma:15487",
+   "title": "Pranatarthi Haram",
+   "licence": "Public Domain",
+   "noisy": false,
+   "noise_floor_db": -19.2,
+   "lufs": -7.6,
+   "clipped": 943,
+   "rate": 44100
+  },
+  {
+   "id": "incompetech:USUAN1700006",
+   "title": "Hidden Wonders",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -28.1,
+   "lufs": -16.1,
+   "clipped": 1,
+   "rate": 44100
+  },
+  {
+   "id": "incompetech:USUAN1400018",
+   "title": "Jalandhar",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -23.9,
+   "lufs": -13.5,
+   "clipped": 8,
+   "rate": 44100
+  },
+  {
+   "id": "incompetech:USUAN1400050",
+   "title": "Vadodora Chill Mix",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -31.8,
+   "lufs": -12.8,
+   "clipped": 6328,
+   "rate": 44100
+  },
+  {
+   "id": "fma:154693",
+   "title": "And the Pendulum Swings",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -26.7,
+   "lufs": -9.8,
+   "clipped": 860,
+   "rate": 44100
+  },
+  {
+   "id": "fma:154694",
+   "title": "Elephant Sphere",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -20.1,
+   "lufs": -8.8,
+   "clipped": 2441,
+   "rate": 44100
+  },
+  {
+   "id": "fma:154695",
+   "title": "Moon Shadow",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -18.6,
+   "lufs": -8.9,
+   "clipped": 13685,
+   "rate": 44100
+  },
+  {
+   "id": "fma:154696",
+   "title": "The Jewel and Me",
+   "licence": "CC BY 4.0",
+   "noisy": false,
+   "noise_floor_db": -32.2,
+   "lufs": -11.3,
+   "clipped": 1498,
+   "rate": 44100
+  }
+ ]
+}
