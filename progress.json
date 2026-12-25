@@ -642,11 +642,1026 @@
     "source": "fsd50k",
     "release": "fsd50k"
   },
+  "fsd50k-eval-2-0002.tar": {
+    "sha256": "9d5ac71a224121c874d3db41b16effdfd9c11fd95a26a33f8172000ea073d389",
+    "size": 193996800,
+    "count": 577,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-2-0003.tar": {
+    "sha256": "b8fc43e152652b34518fedfa6dc785f1e530c999d6aa2c47bdf4ca4cc65f1a89",
+    "size": 194211840,
+    "count": 552,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-2-0004.tar": {
+    "sha256": "21464cc8a7cb13dada5a4c1479db71b8e60bccc64ae777ca16efc043db523e5f",
+    "size": 194160640,
+    "count": 511,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-2-0005.tar": {
+    "sha256": "bea98591a2cbe64a56b8a9210f1e933157f8cb49fd5d5a771b61115e47ad062c",
+    "size": 194447360,
+    "count": 554,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
+  "fsd50k-eval-2-0006.tar": {
+    "sha256": "13b7820bfbc976ce71d4c345ad0d254c8cc98efd86583e9a04ed36f241575bb4",
+    "size": 47155200,
+    "count": 124,
+    "source": "fsd50k",
+    "release": "fsd50k"
+  },
   "kenney-0001.tar": {
     "sha256": "d306b721231e403c642e0331a63b2bb7cfe16e4d29e387a2820623e2f87adb1b",
     "size": 4894720,
     "count": 395,
     "source": "kenney"
+  },
+  "music-archive-1-0001.tar": {
+    "sha256": "e83ff054a785b55dd65991b62102b32a68ba1a8c7d5101b796d226398c655e6e",
+    "size": 191938560,
+    "count": 20,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0002.tar": {
+    "sha256": "e6adfadbe95c1cd1be95a0255d89821177900c7d9962ee7193ceb95968420807",
+    "size": 192962560,
+    "count": 27,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0003.tar": {
+    "sha256": "80d18daf850adb047dcfafd2349a01a9fb6883836c8335d653c036c3f0b8cb21",
+    "size": 188221440,
+    "count": 18,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0004.tar": {
+    "sha256": "94aa6b25714fe06a939592ab41c43ac4de9994bac567da1e2b36c2f39ec336df",
+    "size": 191426560,
+    "count": 20,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0005.tar": {
+    "sha256": "3bdb42ff3010571b007df0de154305890658e847d9dc5f68105c4e9633606ba8",
+    "size": 193863680,
+    "count": 12,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0006.tar": {
+    "sha256": "12bb94986a87774db71338b7a608a9355ec401e388612cf4f1783b84f3f8237d",
+    "size": 189532160,
+    "count": 18,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0007.tar": {
+    "sha256": "9d1675f26dac367a996953316e30b13232f23eddd0e087f7e2df624344e39d5b",
+    "size": 193505280,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0008.tar": {
+    "sha256": "2804816bbe4c1eecc82381313ef21a8055e5b0fd8909aba85d473bb8f8e7bf87",
+    "size": 184268800,
+    "count": 34,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0009.tar": {
+    "sha256": "63390af1c705a3516c67608b9c31eca77f7ee8b421458c8bf688a45c00034091",
+    "size": 194252800,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0010.tar": {
+    "sha256": "702c3357d57b97d70324ab2c4c4d9988ff48d54f6977a572123872fd91d1e958",
+    "size": 193157120,
+    "count": 21,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-1-0011.tar": {
+    "sha256": "1ecfcc8776ccc9343bc91eff4525d35e6f865db8bd1d1b758036310b7fdc3f90",
+    "size": 77537280,
+    "count": 10,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0001.tar": {
+    "sha256": "30335307bd5352ac7d6d14665b9c7846e7f3949a8a6b3151a7422abc45f3ad77",
+    "size": 193116160,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0002.tar": {
+    "sha256": "cf9a53d678edd5463952fc1fae8e055ad7de0c1fdb68cf33149facac0ef71bbd",
+    "size": 185630720,
+    "count": 17,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0003.tar": {
+    "sha256": "dfee7789aca32822463d74b0dc9868cf9162047a71acfd4032c64089f91ece81",
+    "size": 190945280,
+    "count": 14,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0004.tar": {
+    "sha256": "3ad20f3ff84cf8520b866b6ef44a08245b953cbfcf70013877622da7b9ae005a",
+    "size": 189286400,
+    "count": 16,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0005.tar": {
+    "sha256": "0493f997d290311b484d5284d8fac7cd7774bacdce2bd0b5e1195d74c01787b0",
+    "size": 190812160,
+    "count": 12,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0006.tar": {
+    "sha256": "0e1c2f997e54be78d34f9cb39237d20d461f01e2a941c4f769dcae154fd17c6a",
+    "size": 193228800,
+    "count": 24,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0007.tar": {
+    "sha256": "f7b9af86ef69de552c670f994b76e0180ecba80b465ffeaab264aac02d6fcc4f",
+    "size": 189450240,
+    "count": 13,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0008.tar": {
+    "sha256": "f16aaea35827bc4dc6d5ab6445e61f7f148212fe206b5821ee1b07ef7e1c68e3",
+    "size": 187494400,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-2-0009.tar": {
+    "sha256": "f0f1b7047cc60d79b49100367e6e17110d82661a574be345b3aedd07bfa697bc",
+    "size": 51783680,
+    "count": 9,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0001.tar": {
+    "sha256": "826db2e01bc1cda58ae4e0fd1d03d17adfb939278c61f063d4e2621e37577f2e",
+    "size": 188477440,
+    "count": 13,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0002.tar": {
+    "sha256": "ee2ec6e51a225584b7eaf79ec7dc7138b969e7d8978a5d004674c8e9641ab457",
+    "size": 192133120,
+    "count": 27,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0003.tar": {
+    "sha256": "400150792c5684163c2fdd8e5b89a54c27e4bf9c1c0e53b1bad402c107dec67c",
+    "size": 194723840,
+    "count": 35,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0004.tar": {
+    "sha256": "88a15b75ad10f2d5d1192961751084938824739e30445937d6070e95eb08a2b3",
+    "size": 185825280,
+    "count": 43,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0005.tar": {
+    "sha256": "f63725363ebe6cbeebb173f2d454db82e71c1ef24205810448ba0e353351c84e",
+    "size": 179015680,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0006.tar": {
+    "sha256": "ea2d98d6602531d860fe72218901abcc04803a5c07180cc79b0aa63dc5ee0ddd",
+    "size": 190392320,
+    "count": 17,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0007.tar": {
+    "sha256": "6a06fe40c0b5f85ea1b81dc0f8b4e67f0d3682eea94ed01f7c9dd99fd08c8eba",
+    "size": 193484800,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-archive-3-0008.tar": {
+    "sha256": "c31fa5ea7ce9ba26aaef5f7196c075404a9f1e88019c6b7ab903738edd95c20d",
+    "size": 60467200,
+    "count": 6,
+    "source": "music",
+    "release": "music"
+  },
+  "music-first-1-0001.tar": {
+    "sha256": "8dfe4b821b0b18e734a9c7c42facd3f9d8055b7207b4daa20224a180b27ba2f8",
+    "size": 190863360,
+    "count": 34,
+    "source": "music",
+    "release": "music"
+  },
+  "music-first-1-0002.tar": {
+    "sha256": "838c9b0be7659e39195e72c3623c21ce7b827851b31ac9e6832a490b6be216d9",
+    "size": 186572800,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-first-1-0003.tar": {
+    "sha256": "20ad31770268f330e847d4fb19df475a3a3e19add90386a393b2de1ad17bc3e1",
+    "size": 189829120,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-first-1-0004.tar": {
+    "sha256": "750980abe78dccc291c9f39e15e29266c3041dfc7205579944412654f39df56e",
+    "size": 194877440,
+    "count": 29,
+    "source": "music",
+    "release": "music"
+  },
+  "music-first-1-0005.tar": {
+    "sha256": "b206ba798aeaccd45aac3dbd1116f68177ceb4492cba14a921e18d04dc29f335",
+    "size": 53370880,
+    "count": 11,
+    "source": "music",
+    "release": "music"
+  },
+  "music-fma-12-0001.tar": {
+    "sha256": "6910dab57174c7fe0607457ab3d535453ddb3d35d5f1ddf8f6820d334830e3b9",
+    "size": 188026880,
+    "count": 32,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-12-0002.tar": {
+    "sha256": "90b85812980761a8812766e1b71ad1b3809eccefbe67dace9b1efe3cc8fa5c06",
+    "size": 193914880,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-12-0003.tar": {
+    "sha256": "1ebd89ce4a2c6ae309f0332b7286881136ca12c75ea50249f62e7532a57ee44f",
+    "size": 189952000,
+    "count": 31,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-14-0001.tar": {
+    "sha256": "66c6fe5721dad7d74f16c2088d1504e367a7fd8e9a79510b0df788b7429c894b",
+    "size": 183705600,
+    "count": 23,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-14-0002.tar": {
+    "sha256": "92ed23645c615c27f12ee6ac52a68f0602a9cb8bcc4518c370b09a590f4bcfcf",
+    "size": 194119680,
+    "count": 28,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-16-0001.tar": {
+    "sha256": "053dfd0722381e04acad73bb968f82312006f44dda0fa98b7bb53390831540c2",
+    "size": 175708160,
+    "count": 37,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0001.tar": {
+    "sha256": "5ab47fdd5085c2a6febf7e8c93115f2809f08a7bec4d2acb12bce08180ee9119",
+    "size": 193904640,
+    "count": 24,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0002.tar": {
+    "sha256": "a73003347e802ed090763805161c412419faa1a4d067fb45a8659301bd1342db",
+    "size": 193341440,
+    "count": 34,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0003.tar": {
+    "sha256": "91d7fa20f42acec839bef34bf469c58014482d8cb74d6ccad40707eb46955570",
+    "size": 188037120,
+    "count": 25,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0004.tar": {
+    "sha256": "adca8280a6d7677a565c4d8296d7be1c9ca800c8bcf8f72bd46ee4d030d81aa8",
+    "size": 193351680,
+    "count": 20,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0005.tar": {
+    "sha256": "90d2ac6b15c5c512895043100ae441da9cf74fa039ce528d70d8d9348b9d9e91",
+    "size": 194263040,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0006.tar": {
+    "sha256": "049258311278e19198495bcc4543cea1a000276f4773d36b2397d3d48125903b",
+    "size": 188395520,
+    "count": 27,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0007.tar": {
+    "sha256": "9cd83615bc34a47c9d154a7e42593ea602c43996f63ba5c9524520c9c6d1d491",
+    "size": 190781440,
+    "count": 27,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0008.tar": {
+    "sha256": "42dc1512828b37f65820e1b5d7b8300e5be4383bb205eed1d4f181b4bbddc0dc",
+    "size": 185313280,
+    "count": 29,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0009.tar": {
+    "sha256": "0bca3862d1a8892ea8343b82f38d061e6a95fef758fd46247b5a71cf65159d42",
+    "size": 187729920,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0010.tar": {
+    "sha256": "d666b6153c488b136d1dfafa9a0ef2672c2a8ffe5594da6e2e7ae0e2360eaf8d",
+    "size": 191528960,
+    "count": 25,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0011.tar": {
+    "sha256": "9253dc490a41e2b72109fe17ee567916ecf0dbb597f5b0085b972113ef192f61",
+    "size": 178493440,
+    "count": 23,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-2-0012.tar": {
+    "sha256": "f369245713ef0394aa1957f28ae75424fb14be1a4bc827c4085a7f92d04da4d3",
+    "size": 69550080,
+    "count": 9,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0001.tar": {
+    "sha256": "1e6e30f4c507e70b186a775479b6c15c4fc773cf4455c85e17f821bc573059c4",
+    "size": 190126080,
+    "count": 21,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0002.tar": {
+    "sha256": "eab6d06580bf0645b1f8a28b712c912bf184ec05f4c448fb1b2f0bc8e5f514a4",
+    "size": 191590400,
+    "count": 16,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0003.tar": {
+    "sha256": "e7c04686614dcf8b6a766abc720f3ddec5374a2f9a71041de01ab8e394e00557",
+    "size": 189655040,
+    "count": 16,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0004.tar": {
+    "sha256": "7d18ef3b59e0a1145e19785b566f072d61fd618fc5884cd6c31d4f5f4282addc",
+    "size": 178206720,
+    "count": 15,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0005.tar": {
+    "sha256": "ce080f3b1269ecae10ea464411177da8376f048c126b321ad48939ec7075bc3a",
+    "size": 178360320,
+    "count": 20,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0006.tar": {
+    "sha256": "b9c125f670576d79a79124a2d2a831df8be215cc9d193bae897434c8a6dec65c",
+    "size": 185640960,
+    "count": 18,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0007.tar": {
+    "sha256": "4bb264e5cdb0d9aa19f9d672c3a6872625b9da5d444e9ec436488e27d03e0718",
+    "size": 187934720,
+    "count": 20,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0008.tar": {
+    "sha256": "a049ef7ec218998946517f95b0f39579b2cbd55952aeece70f8afa464d71230c",
+    "size": 181800960,
+    "count": 22,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-4-0009.tar": {
+    "sha256": "2f48277da3e2afe15546e0d80dd21487c06b72c195fa2a859ef0fbf7f4cf82bb",
+    "size": 160665600,
+    "count": 22,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0001.tar": {
+    "sha256": "6f2bd8eb25015d4790746db6f5a897b8c1bf782acb64fabc2c4ef7be96ec2fcd",
+    "size": 189818880,
+    "count": 25,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0002.tar": {
+    "sha256": "a2d0fa52783b27abb8f62663577a339f8d296c1950c86495fc6dca811ad7b837",
+    "size": 190914560,
+    "count": 27,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0003.tar": {
+    "sha256": "bc3fa771a267e0d64dfbdad0983cece7ec7f171d0fd3b96104d77f44aeff365b",
+    "size": 194826240,
+    "count": 32,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0004.tar": {
+    "sha256": "d2e3f24d343eb9463a171d420ea2e7737e4325ee96c64d517a640539a2efe6f6",
+    "size": 193300480,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0005.tar": {
+    "sha256": "13731c9c667922bda28e2a1f4d6112c138e1b3c276278a335efff91529938854",
+    "size": 186081280,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0006.tar": {
+    "sha256": "fcf9f2a8ade9df3fd655026297e957cfcd48f8caf8dd81d402d89678d37073a1",
+    "size": 187074560,
+    "count": 24,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0007.tar": {
+    "sha256": "f3ab651011b02a5c786f70f1cf620ffa0088c6513756e98442511e57bee34782",
+    "size": 181237760,
+    "count": 24,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0008.tar": {
+    "sha256": "a4e0ee66936fb4c82f98544d10a7791323b8bbf11bf712e927b25064c2bd1752",
+    "size": 193812480,
+    "count": 23,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0009.tar": {
+    "sha256": "94f29814b7ebfa1fd44319cf389f376753ec9d05564d03a211fc588075e53d52",
+    "size": 193290240,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0010.tar": {
+    "sha256": "8c199dd39794a386c594c4d09102a5d36fecb0e8b65a19158ff5087175fcee1f",
+    "size": 189921280,
+    "count": 27,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-6-0011.tar": {
+    "sha256": "416f8d7e1cb644d1c9b86c2cdff98d454e038d94a55dc5c54fcfb0fcaca402ab",
+    "size": 97863680,
+    "count": 14,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0001.tar": {
+    "sha256": "45a6281e32b655227f323fdee23613bb81296e21a0b0aeedbbbba1881964c228",
+    "size": 188958720,
+    "count": 25,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0002.tar": {
+    "sha256": "52c46a27c0eecfdccb14720cd4a4ea4ba3c950656fc193827ed1961edd62203c",
+    "size": 182712320,
+    "count": 27,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0003.tar": {
+    "sha256": "77ebbfc71eba663688cac102a92c341e6168ede19bb73636a6d48c565a88268b",
+    "size": 190812160,
+    "count": 29,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0004.tar": {
+    "sha256": "e29a30b5173cf90b5bf057e0994f3157475b8f6fc0ee7c1c3f8a060cf4eef2e6",
+    "size": 194027520,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0005.tar": {
+    "sha256": "4ef395553a7467d4ae295521bd083bb46ec1b82d3686be306de8ae2166536c5d",
+    "size": 179066880,
+    "count": 25,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0006.tar": {
+    "sha256": "9301fd3c996d08203a4c5566e39ff0b3b23dc908ccd8ee39fea6bd480becd1d1",
+    "size": 191170560,
+    "count": 20,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0007.tar": {
+    "sha256": "aab89b37587ef8f932928e2882131618960e936c37070c123f3fc4da1d0ae534",
+    "size": 188672000,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0008.tar": {
+    "sha256": "cf7f0f06d9292f7eca60a34ab3bfe1c147c4cbff484468d7da850ad646ee6344",
+    "size": 189849600,
+    "count": 23,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-fma-8-0009.tar": {
+    "sha256": "4eb33621320e78a1e84e88f3e1a8fd3860c72dd45625e3a1aaa819b2a0cccc39",
+    "size": 191385600,
+    "count": 26,
+    "source": "music-fma",
+    "release": "music-fma"
+  },
+  "music-incompetech-1-0001.tar": {
+    "sha256": "c814e0c40c710a2c7961586355c22b71d2b6e4698434dfee41cfa36ac4004781",
+    "size": 187043840,
+    "count": 33,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0002.tar": {
+    "sha256": "7ac7f5a78e13649e001477758ac80949bcfeb3aa8bd7375f2c9ef08777488ce8",
+    "size": 191283200,
+    "count": 37,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0003.tar": {
+    "sha256": "7d08e4f883678d6ef912fc911f855296ca6c32ea9a2066bcfab451c487a01acd",
+    "size": 191047680,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0004.tar": {
+    "sha256": "aa5ca30c53a800f115a6ec07e571fec1fa7803b63b8885f82587eb28e8de1518",
+    "size": 191447040,
+    "count": 38,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0005.tar": {
+    "sha256": "2ccad2225a131a1a01f9d74624da292150ac271df343a9990daec2b66dd356f0",
+    "size": 190433280,
+    "count": 33,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0006.tar": {
+    "sha256": "13e22c52ecf7c4bbc792c59cf86bc222b4e0d3bf7121821237a0915d3aa769c5",
+    "size": 192808960,
+    "count": 31,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0007.tar": {
+    "sha256": "cd91b0b9c416a3476bb5e5938b7b939d10d1dc57ada6820c59e2079dec5a2cf2",
+    "size": 194201600,
+    "count": 35,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0008.tar": {
+    "sha256": "00ec4e0d7319e5f8f036206b0397498b02eea597c7c05e3a87ec462077323dcd",
+    "size": 190873600,
+    "count": 36,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0009.tar": {
+    "sha256": "f7c72d643f2c03ddb74c96701735c6ca078a9affa3d13f3eb80e27b961b606b6",
+    "size": 193658880,
+    "count": 34,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0010.tar": {
+    "sha256": "a791acec448e1a3916263120f2a87beb98a4410164bdeff1f9c5e4e0ee0ae0c1",
+    "size": 191262720,
+    "count": 33,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0011.tar": {
+    "sha256": "4b3b0d4ba1f14b0c1421357821be518e8b887e1845a851bea94f7fa36eaecbcd",
+    "size": 183408640,
+    "count": 31,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-1-0012.tar": {
+    "sha256": "f1b760cf30832d59a622a463b1071591185423285dcb03c901a3940f2fb3c02f",
+    "size": 105093120,
+    "count": 16,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0001.tar": {
+    "sha256": "4094ac5564075f13e15c8de4191791e555e4b516aefc8fb24229a16ca565d518",
+    "size": 194007040,
+    "count": 35,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0002.tar": {
+    "sha256": "1d2c74ef8d2a7bd85cc9ebca872bbec5735f27e9949b063b82c69efebc1c11a5",
+    "size": 192983040,
+    "count": 31,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0003.tar": {
+    "sha256": "7ea3c8728f152539324aa5eb5e90ff12ae2d35d193a4f30e48ab95d348cff752",
+    "size": 185047040,
+    "count": 33,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0004.tar": {
+    "sha256": "9af2b643b1f4cb81e74dff7e8f1db23cd61dbe935726b035f09b62c26716adf6",
+    "size": 193085440,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0005.tar": {
+    "sha256": "3ea3ff156e5cab19970f42789a9acbba864bff188014d3b44da80fd8156ac0dd",
+    "size": 192522240,
+    "count": 37,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0006.tar": {
+    "sha256": "986bf9d642584c790390726d29141740ac84d6200fbb767198a46cbb7fa4c193",
+    "size": 193310720,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0007.tar": {
+    "sha256": "075cb7a2d9e3fc93a74b848801ac08577a4040b8f404f9bb7e2d6f506c319906",
+    "size": 194529280,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0008.tar": {
+    "sha256": "ce07a8fccc71bc080e8097e8dddf3ac489b34dee0ca1277cff225d3ee995afa6",
+    "size": 188313600,
+    "count": 25,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0009.tar": {
+    "sha256": "a4a63e74b54ea361b991cbc3a8f935e0d773388f53056c491c3d30ce73df0c02",
+    "size": 192030720,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0010.tar": {
+    "sha256": "2509a9e9317b0c6f7152b5c21d5ba1080d06e26b59b2c9ecb87264ba830598ab",
+    "size": 186071040,
+    "count": 24,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0011.tar": {
+    "sha256": "5659ea988d47d9c50c55d39bb9448ec1801927783afcde8c34ffa045d08bb873",
+    "size": 174510080,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0012.tar": {
+    "sha256": "dc8cac3e36f804e7729202b1308f5007fb254817fd7c7264649a51ac5376d857",
+    "size": 189214720,
+    "count": 18,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-2-0013.tar": {
+    "sha256": "572bcb5bcc8c4e2fb1fc718878624125e3c3694828b9f7b6c753cd31e0d3a508",
+    "size": 143329280,
+    "count": 17,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0001.tar": {
+    "sha256": "39c93d45366b0254dd1d4e12e60318b9e374a6722cee3074e36a5aabc701cd60",
+    "size": 188876800,
+    "count": 20,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0002.tar": {
+    "sha256": "2644b88cf626b877cfc741b7e2fb4980c993454bfac29e49abbbd3d71bbd566c",
+    "size": 194293760,
+    "count": 27,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0003.tar": {
+    "sha256": "31ba302a0312555824418750c6fc3559dac9dab4d9d0a1ab474c3f85578ddaa9",
+    "size": 185282560,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0004.tar": {
+    "sha256": "7fcf2c6c818af2d4b8b6dc9185348c7054379bf307fe1d3b4743f8688ca7abde",
+    "size": 192010240,
+    "count": 23,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0005.tar": {
+    "sha256": "f6a4bb37bfbf9e59cc72408a4d27d63cc0cd01abcf2afca8f5f119cce60d6e0a",
+    "size": 192849920,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0006.tar": {
+    "sha256": "d3ac46916dbcd009001ca29e027dc75001639393fc269edad50c1d9017fc2f90",
+    "size": 193259520,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0007.tar": {
+    "sha256": "6e13e8081483337829373b1c31e3e20c8402a4231a4fe67e482f95cd387bfe00",
+    "size": 190586880,
+    "count": 27,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0008.tar": {
+    "sha256": "4215526f496e061edfe7188b4d40bfd5dfc8543759a49f07d96b4d8c4f73bc24",
+    "size": 192686080,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0009.tar": {
+    "sha256": "785cbe3acaf635998d34f33378368011a0919cfe977e5787eb00480d97deff60",
+    "size": 193167360,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0010.tar": {
+    "sha256": "42730822d4ec5127768e55e569a4119b922a015c420d8337721c1a869609de61",
+    "size": 191764480,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-3-0011.tar": {
+    "sha256": "9308d7faee940bea53b3fce02e27c60b4608466429e0bf681a079c394848b703",
+    "size": 110663680,
+    "count": 18,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0001.tar": {
+    "sha256": "a630448b072742cc95f9e478f734307d673e8338cd47cdbf98b1fe6f50853154",
+    "size": 186961920,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0002.tar": {
+    "sha256": "76b8379fb662651a071d99cbcf2bf7966083dd93caf4b7db089807873d7ee93f",
+    "size": 191754240,
+    "count": 15,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0003.tar": {
+    "sha256": "23429647dfdfd27570fcbb90d8898925380181fbc77608e2b4170adebabce91f",
+    "size": 192440320,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0004.tar": {
+    "sha256": "2c025ac0b98153b1efd79b1fe0fbe7e68daaa4339b99c300f593bc2a7e854dbf",
+    "size": 191426560,
+    "count": 28,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0005.tar": {
+    "sha256": "fa6b5ef7e72631b0a61caea885c10025536910e3cc1ab80fbd6e160901cbfb9c",
+    "size": 191262720,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0006.tar": {
+    "sha256": "54e70f4b8398aedd06b72b34fe07d903224544c75d7e20d35cc1eab16964b4ad",
+    "size": 194088960,
+    "count": 25,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0007.tar": {
+    "sha256": "4fdbc2dd488119e42f56e02ff62eed6f77395f15d59b17b1ecb5f1352e402f2c",
+    "size": 194682880,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0008.tar": {
+    "sha256": "bd77f7d7917d0b23f545740afbb3d5aeb2d36b82f92fd57fe650731797467bdd",
+    "size": 194529280,
+    "count": 25,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0009.tar": {
+    "sha256": "5637addc5dcb5cb2f68a5a5c2640a05e1daf527653f4074ffe578b9e9c004dd6",
+    "size": 190238720,
+    "count": 25,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0010.tar": {
+    "sha256": "0edcacf143faf027a93451b7fefffbc68b90246bbc5be3bb3a50ff2d03016ceb",
+    "size": 193628160,
+    "count": 26,
+    "source": "music",
+    "release": "music"
+  },
+  "music-incompetech-4-0011.tar": {
+    "sha256": "83862bacae485fed24141e978588afced29898ddae1683ec77f010b225aede8c",
+    "size": 31692800,
+    "count": 8,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0001.tar": {
+    "sha256": "d1f270ac4e9f44f7c446b8d2304cc1577432934e756c2d7bcfc555e04a4257d3",
+    "size": 183756800,
+    "count": 17,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0002.tar": {
+    "sha256": "0c9e3cb5ca695b3b1610026ad79fa1ab65cc1937faced50c04bb44898b43ef31",
+    "size": 189470720,
+    "count": 23,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0003.tar": {
+    "sha256": "b63200b204119ae6ef6a1ac630d55e7a8876df7c633368710c67cc8b75a49e17",
+    "size": 183664640,
+    "count": 23,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0004.tar": {
+    "sha256": "1fbc0f5924e8a78b1833aa408f9be6e37ce4eb11ad7a05dcb46db0816cf34257",
+    "size": 192901120,
+    "count": 32,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0005.tar": {
+    "sha256": "a5ca6a457b592132d46f46bfed72d76932666378e6ea5b1a7571da42ffee4b9c",
+    "size": 183623680,
+    "count": 30,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0006.tar": {
+    "sha256": "9e94d8e8b471f3849882323b979c4ec57ca330d92849bd78d4e0e04a616b5d0c",
+    "size": 191252480,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0007.tar": {
+    "sha256": "14fcd277634b65c574c5af387a5af79cbe15f202528557fc691e84d49694324b",
+    "size": 191539200,
+    "count": 27,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0008.tar": {
+    "sha256": "a6cbe574ff1d7af3b30beef7c11a0feaf594e3b6daae4541ae801740cafa3c87",
+    "size": 174028800,
+    "count": 18,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0009.tar": {
+    "sha256": "fb9b54372205e924b82b24960aa5c2ec518fa876f102d2d98822ac30c4b43535",
+    "size": 190453760,
+    "count": 12,
+    "source": "music",
+    "release": "music"
+  },
+  "music-india-1-0010.tar": {
+    "sha256": "aa84606ceb6d94a3e0770ac36a95675750f966048537eed77a887b1e393f53d9",
+    "size": 118528000,
+    "count": 13,
+    "source": "music",
+    "release": "music"
+  },
+  "music-zenodo-1-0001.tar": {
+    "sha256": "999061e7659c2b86d09e7e522b89f32d7c6a1870c4e56f011074a1019cb74943",
+    "size": 191334400,
+    "count": 22,
+    "source": "music",
+    "release": "music"
+  },
+  "music-zenodo-1-0002.tar": {
+    "sha256": "bb7110c969f51bb35683423ed034887eea65283a57e182be8fe24b084faf9392",
+    "size": 115640320,
+    "count": 14,
+    "source": "music",
+    "release": "music"
+  },
+  "music-zenodo-2-0001.tar": {
+    "sha256": "0f40fa30766be087cff22aa1acae0f2d410a08ec4fde2455dfacc883624e1131",
+    "size": 26398720,
+    "count": 662,
+    "source": "music",
+    "release": "music"
   },
   "opengameart-0001.tar": {
     "sha256": "e6103bd3423dc2962722eccb0143354a875f859bb89fbf1d0a6fa77880dcbb19",
@@ -832,9 +1847,117 @@
       "packs": 5
     },
     "fsd50k-eval-2": {
+      "finished": true,
+      "stored": 2319,
+      "refused": 80,
+      "packs": 6
+    },
+    "music-archive-1": {
+      "finished": true,
+      "stored": 238,
+      "refused": 16,
+      "packs": 11
+    },
+    "music-archive-2": {
       "finished": false,
-      "stored": 1,
+      "stored": 153,
+      "refused": 12,
+      "packs": 9
+    },
+    "music-archive-3": {
+      "finished": true,
+      "stored": 195,
+      "refused": 2,
+      "packs": 8
+    },
+    "music-first-1": {
+      "finished": true,
+      "stored": 122,
       "refused": 0,
+      "packs": 5
+    },
+    "music-fma-12": {
+      "finished": false,
+      "stored": 89,
+      "refused": 6,
+      "packs": 3
+    },
+    "music-fma-14": {
+      "finished": false,
+      "stored": 51,
+      "refused": 10,
+      "packs": 2
+    },
+    "music-fma-16": {
+      "finished": false,
+      "stored": 37,
+      "refused": 5,
+      "packs": 1
+    },
+    "music-fma-2": {
+      "finished": true,
+      "stored": 295,
+      "refused": 23,
+      "packs": 12
+    },
+    "music-fma-4": {
+      "finished": true,
+      "stored": 170,
+      "refused": 52,
+      "packs": 9
+    },
+    "music-fma-6": {
+      "finished": true,
+      "stored": 274,
+      "refused": 18,
+      "packs": 11
+    },
+    "music-fma-8": {
+      "finished": false,
+      "stored": 227,
+      "refused": 17,
+      "packs": 9
+    },
+    "music-incompetech-1": {
+      "finished": true,
+      "stored": 387,
+      "refused": 13,
+      "packs": 12
+    },
+    "music-incompetech-2": {
+      "finished": true,
+      "stored": 354,
+      "refused": 13,
+      "packs": 13
+    },
+    "music-incompetech-3": {
+      "finished": true,
+      "stored": 277,
+      "refused": 0,
+      "packs": 11
+    },
+    "music-incompetech-4": {
+      "finished": true,
+      "stored": 262,
+      "refused": 0,
+      "packs": 11
+    },
+    "music-india-1": {
+      "finished": true,
+      "stored": 217,
+      "refused": 3,
+      "packs": 10
+    },
+    "music-zenodo-1": {
+      "finished": true,
+      "stored": 36,
+      "refused": 0,
+      "packs": 2
+    },
+    "music-zenodo-2": {
+      "finished": true,
+      "stored": 662,
+      "refused": 22,
       "packs": 1
     },
     "packs-1": {
